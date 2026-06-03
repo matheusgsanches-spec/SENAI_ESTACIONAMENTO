@@ -1,0 +1,14 @@
+C:\Users\487313624\Documents\Senai estacionamento\obj\Debug\net8.0\Senai estacionamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\487313624\Documents\Senai estacionamento\obj\Debug\net8.0\Senai estacionamento.AssemblyInfoInputs.cache
+C:\Users\487313624\Documents\Senai estacionamento\obj\Debug\net8.0\Senai estacionamento.AssemblyInfo.cs
+C:\Users\487313624\Documents\Senai estacionamento\obj\Debug\net8.0\Senai estacionamento.csproj.CoreCompileInputs.cache
+C:\Users\487313624\Documents\Senai estacionamento\bin\Debug\net8.0\Senai estacionamento.exe
+C:\Users\487313624\Documents\Senai estacionamento\bin\Debug\net8.0\Senai estacionamento.deps.json
+C:\Users\487313624\Documents\Senai estacionamento\bin\Debug\net8.0\Senai estacionamento.runtimeconfig.json
+C:\Users\487313624\Documents\Senai estacionamento\bin\Debug\net8.0\Senai estacionamento.dll
+C:\Users\487313624\Documents\Senai estacionamento\bin\Debug\net8.0\Senai estacionamento.pdb
+C:\Users\487313624\Documents\Senai estacionamento\obj\Debug\net8.0\Senai estacionamento.dll
+C:\Users\487313624\Documents\Senai estacionamento\obj\Debug\net8.0\refint\Senai estacionamento.dll
+C:\Users\487313624\Documents\Senai estacionamento\obj\Debug\net8.0\Senai estacionamento.pdb
+C:\Users\487313624\Documents\Senai estacionamento\obj\Debug\net8.0\Senai estacionamento.genruntimeconfig.cache
+C:\Users\487313624\Documents\Senai estacionamento\obj\Debug\net8.0\ref\Senai estacionamento.dll
